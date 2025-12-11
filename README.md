@@ -5,11 +5,22 @@
 
 ## Installation
 
-1. Create a virtual environment using
+
+1. Clone the repository
+```bash
+git clone https://github.com/Fuad2005/US_Accident_Probability_Analysis.git
+```
+
+2. Change directory to the cloned repository
+```bash
+cd US_Accident_Probability_Analysis
+```
+
+3. Create a virtual environment 
 ```bash
 python3 -m venv venv
 ```
-2. Activate the virtual environment using
+4. Activate the virtual environment 
 
 a. For MacOS:
 ```bash
@@ -23,12 +34,11 @@ venv\Scripts\activate
 ```
 
 
-3. Install the required packages using
+5. Install the required packages using
 ```bash
 pip install -r requirements.txt
 ```
-
-4. Download the dataset from https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents and place it in root directory (next to analysis.ipynb)
+6. Download the dataset from https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents and place it in root directory (next to analysis.ipynb)
 
 
 ## Usage
